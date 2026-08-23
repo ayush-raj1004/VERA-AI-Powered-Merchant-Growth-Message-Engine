@@ -53,7 +53,7 @@ def metadata() -> dict[str, Any]:
             "Deterministic context-grounded composer "
             "with trigger dispatch and merchant/customer state"
         ),
-        "contact_email": "your-email@example.com",
+        "contact_email": "aayuraj7164@gmail.com",
         "version": "1.0.0",
         "submitted_at": datetime.now(timezone.utc).isoformat(),
     }
