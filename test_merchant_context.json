@@ -1,0 +1,48 @@
+{
+  "scope": "merchant",
+  "context_id": "m_001_drmeera_dentist_delhi",
+  "version": 1,
+  "delivered_at": "2026-08-23T14:00:00Z",
+  "payload": {
+    "merchant_id": "m_001_drmeera_dentist_delhi",
+    "category_slug": "dentists",
+    "identity": {
+      "name": "Dr. Meera's Dental Clinic",
+      "city": "Delhi",
+      "locality": "Lajpat Nagar",
+      "owner_first_name": "Meera"
+    },
+    "performance": {
+      "window_days": 30,
+      "views": 2410,
+      "calls": 18,
+      "directions": 45,
+      "ctr": 0.021,
+      "leads": 9,
+      "delta_7d": {
+        "views_pct": 0.18,
+        "calls_pct": -0.05,
+        "ctr_pct": 0.02
+      }
+    },
+    "offers": [
+      {
+        "id": "o_meera_001",
+        "title": "Dental Cleaning @ Rs 299",
+        "status": "active"
+      }
+    ],
+    "customer_aggregate": {
+      "total_unique_ytd": 540,
+      "lapsed_180d_plus": 78,
+      "retention_6mo_pct": 0.38,
+      "high_risk_adult_count": 124
+    },
+    "signals": [
+      "stale_posts:22d",
+      "ctr_below_peer_median",
+      "high_risk_adult_cohort",
+      "engaged_in_last_48h"
+    ]
+  }
+}
